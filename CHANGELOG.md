@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
+## [1.3.1] - 2026-11-30
+
+### Fixed
+
+- The tray icon stays where you put it after a restart. If the taskbar wasn't
+  ready yet when the mod started at sign-in, the icon was added without its
+  own identity for the rest of the session, so Windows mixed it up with
+  Windhawk's own tray icon: they moved together, and its place in the
+  visible tray area was forgotten. (#15)
+
 ## [1.3.0] - 2026-11-30
 
 ### Added
@@ -116,6 +126,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
   copy display info.
 - Automatic re-detection of displays after sleep and display changes.
 
+[1.3.1]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.3.1
 [1.3.0]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.3.0
 [1.2.0]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.2.0
 [1.1.0]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.1.0
