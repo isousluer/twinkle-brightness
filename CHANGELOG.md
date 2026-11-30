@@ -4,7 +4,7 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
-## [Unreleased] - 1.3.0
+## [1.3.0] - 2026-11-30
 
 ### Added
 
@@ -116,7 +116,7 @@ and this project follows [Semantic Versioning](https://semver.org/).
   copy display info.
 - Automatic re-detection of displays after sleep and display changes.
 
-[Unreleased]: https://github.com/isousluer/twinkle-brightness/compare/v1.2.0...HEAD
+[1.3.0]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.3.0
 [1.2.0]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.2.0
 [1.1.0]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.1.0
 [1.0.0]: https://github.com/isousluer/twinkle-brightness/releases/tag/v1.0.0
