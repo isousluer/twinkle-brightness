@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://windhawk.net/mods/twinkle-brightness"><img src="https://img.shields.io/badge/Windhawk-catalog-blue" alt="Windhawk catalog"></a>
+</p>
+
+<p align="center">
   <img src="assets/screenshot-panel.png" alt="Brightness panel, dark theme" width="360">
   &nbsp;
   <img src="assets/screenshot-panel-light.png" alt="Brightness panel, light theme" width="360">
